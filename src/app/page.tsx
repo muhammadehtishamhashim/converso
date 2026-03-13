@@ -1,16 +1,13 @@
 import { Button } from "@/components/ui/button";
 import React from "react";
 
-const Home = () => {
+const Page = () => {
   return (
-    <div>
-      <h1 className="underline text-2xl font-bold">
-        Let&rsquo;s get started!!!
-      </h1>
-      <div>
-        <Button> Lets Get started </Button>
-      </div>
+    <div className="flex items-center justify-center gap-4">
+      <h1>Welcome to my SaaS app</h1>
+      <Button>Get Started</Button>
     </div>
   );
 };
-export default Home;
+
+export default Page;
